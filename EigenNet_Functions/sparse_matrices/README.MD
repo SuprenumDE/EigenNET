@@ -1,5 +1,7 @@
 <h1>Sparse Matrices</h1>
 
+![Sparse Matrices](https://github.com/SuprenumDE/EigenNET/blob/main/images/Dense_Sparse_Matrix.jpg)
+
 **Sparse matrices** are among the topics that are often only briefly covered in linear algebra and are then easily forgotten.
 At the same time, they form the basis for numerous methods in science, engineering, and data science.
 Anyone who understands why sparse matrices are so valuable also understands an important aspect of modern numerical mathematics: efficiency often stems not from faster hardware, but from the skillful exploitation of existing structures.
