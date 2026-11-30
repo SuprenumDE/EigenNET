@@ -7,4 +7,4 @@ At the same time, they form the basis for numerous methods in science, engineeri
 Anyone who understands why sparse matrices are so valuable also understands an important aspect of modern numerical mathematics: efficiency often stems not from faster hardware, but from the skillful exploitation of existing structures.
 And sometimes, the many zeros are, of all things, the most important part of the entire matrix.
 
-Here you'll find a description of the topic as a [SPARSE_MATRICES_EN.mlx](https://github.com/SuprenumDE/EigenNET/blob/main/EigenNet_Functions/sparse_matrices/scripts/SPARSE_MATRICES_EN.mlx)  (also available as a PDF file) and as an **R script**.
+Here you'll find a description of the topic as a *Matlab script* [SPARSE_MATRICES_EN.mlx](https://github.com/SuprenumDE/EigenNET/blob/main/EigenNet_Functions/sparse_matrices/scripts/SPARSE_MATRICES_EN.mlx)  (also available as a PDF file) and as an **R script**.
